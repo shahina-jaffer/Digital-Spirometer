@@ -1,0 +1,4 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet"
+"U1","1","ER_OLEDM0.91_1x-I2C","","","","Display:ER_OLEDM0.91_1x-I2C","https://www.buydisplay.com/download/manual/ER-OLEDM0.91-1_Datasheet.pdf"
+"U2","1","ESP32-DEVKIT-V1","","","","Connector_PinHeader_2.54mm:PinHeader_2x15_P2.54mm_Vertical",""
+"U3","1","MPXV7002DP","","","","Package_DIP:DIP-8_W7.62mm",""
